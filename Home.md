@@ -24,3 +24,13 @@ int piece_length;
 class PolyScanner {}  
 ```
     
+##４．多角形に関するクラスの名前はPoly～にしましょう。  
+関数も同様です。例をあげます。
+(細かいところは適当です)  
+
+```
+typedef vector<Point> Poly;
+Poly marge_poly (Poly p, Poly q, int a, int b);
+bool is_regal_poly (int put_poly_id);
+class PolyScanner {}
+```
