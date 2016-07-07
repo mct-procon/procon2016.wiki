@@ -32,13 +32,13 @@ suzuki-dev/PuzzleScaner/PuzzleScanner
 //Folder//  
 ├ Properties - 気にしない  
 ├ Styles  
-|  └ Caption.xaml - キャプションのボタンのデザイン  
+|　  └ Caption.xaml - キャプションのボタンのデザイン  
 └ Pages  
->   ├ Choose_Acceralator.xaml -　アクセラレータページのデザイン  
->   ├ Choose_Acceralator.xaml.cs - アクセラレータページの処理  
->   ├ LoadImageFile.xaml - イメージ選択ページのデザイン  
->   ├ LoadImageFile.xaml.cs - イメージ選択ページの処理  
->   ├ Main_FilterWindow.xaml - HSVフィルタリングの選択ページのデザイン  
->   ├　Main_FilterWindow.xaml.cs - HSVフィルタリングの選択ページの処理(HSVフィルタリングのコードも含む)  
->   ├ Main_ScannerWindow.xaml - スキャンページのデザイン  
->   └ Main_ScannerWindow.xaml.cs - スキャンページの処理(輪郭取得，輪郭の直線化のコードも含む)  
+　   ├ Choose_Acceralator.xaml -　アクセラレータページのデザイン  
+　   ├ Choose_Acceralator.xaml.cs - アクセラレータページの処理  
+　   ├ LoadImageFile.xaml - イメージ選択ページのデザイン  
+ 　  ├ LoadImageFile.xaml.cs - イメージ選択ページの処理  
+　   ├ Main_FilterWindow.xaml - HSVフィルタリングの選択ページのデザイン  
+　   ├　Main_FilterWindow.xaml.cs - HSVフィルタリングの選択ページの処理(HSVフィルタリングのコードも含む)  
+　   ├ Main_ScannerWindow.xaml - スキャンページのデザイン  
+　   └ Main_ScannerWindow.xaml.cs - スキャンページの処理(輪郭取得，輪郭の直線化のコードも含む)  
