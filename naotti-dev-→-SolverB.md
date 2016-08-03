@@ -51,6 +51,7 @@ NodePoly[n-1] -> Null
 多角形5  
 というグループ状態の場合  
   
+<pre>
 NodePoly[8] -NodePoly[6] -NodePoly[0] -> Null  
             |            |  
             |            -NodePoly[1] -> Null  
@@ -62,7 +63,8 @@ NodePoly[7] -NodePoly[3] -> Null
             -NodePoly[4] -> Null  
                            
 NodePoly[5] -> Null  
-  
+</pre>
+    
 ③
 操作対象（5, 7, 8の識別方法）  
 isroot[9] = {false, false, false, false, false, true, false, true, true};  
