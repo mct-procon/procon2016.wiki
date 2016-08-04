@@ -4,8 +4,7 @@
 #「データ構造」(イメージ）  
 class NodePoly : public Poly {  
 private:  
-	int child_num;  
-	NodePoly *child[50];  
+	NodePoly *left_child, *right_child; 
 	bool is_piece;  
 	～略～  
 };  
