@@ -13,6 +13,7 @@ private:
     
 ピースも枠も多角形。  
   
+<pre>
 class Solver {  
 private:  
 	～中略～  
@@ -21,6 +22,7 @@ private:
 	bool is_root[300];  
 	～略～  
 };  
+</pre>  
   
 #「はめる貪欲アルゴリズム」  
 ２つの多角形を引数として、「結合度のMax, 結合度Maxなくっつけ方」を返す.  
