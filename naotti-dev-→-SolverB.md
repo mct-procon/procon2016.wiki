@@ -2,13 +2,15 @@
 をメモします。データ構造はまだ適当。  
   
 #「データ構造」(イメージ）  
+<pre>
 class NodePoly : public Poly {  
 private:  
 	NodePoly *left_child, *right_child; 
 	bool is_piece;  
 	～略～  
 };  
-  
+</pre>  
+    
 ピースも枠も多角形。  
   
 class Solver {  
