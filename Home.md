@@ -19,6 +19,7 @@
 
 ピースに識別用のシールを貼り，人間が現実のピースとコンピュータ上のピースを照合しやすいように
 PuzzleScannerに認識させようとしましたが，認識処理にめちゃくちゃ時間がかかるので断念しました.
+詳しくは[こちら](https://github.com/mct-procon/procon2016/wiki/MarkLearner)
 
 ## 本番で使用されたプログラムたち
 ### PuzzleScanner (Production VersionはSonnaPuzzle)
@@ -29,7 +30,7 @@ PuzzleScannerに認識させようとしましたが，認識処理にめちゃ�
 > 担当：鈴木　豪
 
 パズルが映った画像データを読み込み，画像の二値化→輪郭抽出→直線への近似→ベクタ図形化→データの出力をします．
-詳しくはこちら(工事中)をご覧ください．
+詳しくは[こちら](https://github.com/mct-procon/procon2016/wiki/PuzzleScanner)(工事中)をご覧ください．
 ### PuzzleSolver
 > 言語：C++  
 > 使用ライブラリ：DxLib  
