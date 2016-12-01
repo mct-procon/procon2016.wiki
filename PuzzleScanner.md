@@ -1,6 +1,11 @@
-# 環境 
+# 推奨動作環境  
+ * Windows 7 以降  
+ * 800MB以上のメモリの空き容量
+ * 1024 × 768 ぐらいのディスプレイサイズ
+ * Core 2 Duo 以降のCPU
 
- * Visual Studio 2015  
+# 開発環境  
+ * Visual Studio 2015, 2017 Preview 4-5  
  * C# 6.0 with .Net over 4.5 
  * OpenCV 3.1 (内蔵) 
 
@@ -8,6 +13,7 @@
 スキャナのプロジェクトです．300DPIの解像度の画像以上が好ましいです．  
 
 #使い方  
+*未更新*
 1. OpenCLを使うか設定
 2. 枠の読み取り画像を選択
 3. 適当なHSVフィルタリングの値を指定する
@@ -21,6 +27,7 @@
 4・7の画面でShotボタンを押すと，画面に出ている視覚的な結果を保存することができます．大きさは表示倍率に依存します．
 
 #Project Directory
+*未更新*  
 suzuki-dev/PuzzleScaner/PuzzleScanner  
 ├ App.config - 気にしない  
 ├ App.xaml - 気にしない  
