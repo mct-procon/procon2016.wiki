@@ -5,8 +5,8 @@
  * Core 2 Duo 以降のCPU
 
 # 開発環境  
- * Visual Studio 2015, 2017 Preview 4-5, RC   
- * C# 6.0 with .Net over 4.5  
+ * Visual Studio 2017 
+ * C# 7.0 with .Net over 4.5  
  * OpenCV 3.1 (内蔵)   
 
 # 説明 
